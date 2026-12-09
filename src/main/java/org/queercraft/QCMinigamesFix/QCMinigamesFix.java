@@ -8,6 +8,7 @@ public final class QCMinigamesFix extends JavaPlugin {
     public void onEnable() {
         saveDefaultConfig();
         getServer().getPluginManager().registerEvents(new SpectatorWorldListener(this), this);
+        getServer().getPluginManager().registerEvents(new tpBlockListener(this), this);
         getCommand("qcmf").setExecutor(new QCMinigamesFixCommand(this));
     }
 
